@@ -1,0 +1,9 @@
+pyspark==4.3.0
+pandas>=2.2,<3
+pyarrow>=15
+numpy>=1.26
+pillow>=10
+imagehash>=4.3
+opencv-python-headless>=4.9
+requests>=2.31
+pytest>=8

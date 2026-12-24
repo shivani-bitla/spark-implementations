@@ -7,6 +7,7 @@ Apache Spark projects in PySpark, one per folder. Each one keeps its transformat
 | Folder | What it shows | Status |
 |---|---|---|
 | [sales-analytics](sales-analytics) | Batch job on a sales CSV: explicit schema, aggregations, window functions (share of month, dense_rank), Parquet output, pytest | Done |
+| [saree-design-extraction](saree-design-extraction) | Saree photo collection + public image sets and museum archives turned into border, motif, placement and colour data; Spark for dedupe, multi-source joins, FP-Growth and KMeans | Built; tested on synthetic data |
 | streaming-clickstream | Structured Streaming with event-time windows and watermarks | Planned |
 | spark-sql-etl | Multi-table joins and Spark SQL views over a star schema | Planned |
 | delta-lake-upserts | MERGE-based upserts and time travel with Delta Lake | Planned |

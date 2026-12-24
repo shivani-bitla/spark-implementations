@@ -1,0 +1,8 @@
+# Photos and pipeline outputs stay out of git: the collection is private.
+work/
+data/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp

@@ -1,0 +1,6 @@
+# Optional: CLIP tagging (`tag`) and DINOv2 tile embeddings (`embed`). A GPU is recommended (Colab has one).
+-r requirements.txt
+torch>=2.2
+torchvision>=0.17
+open_clip_torch>=2.24
+pillow-heif>=0.16  # iPhone HEIC photos
